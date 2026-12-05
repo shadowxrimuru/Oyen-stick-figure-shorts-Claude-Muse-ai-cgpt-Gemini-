@@ -18,3 +18,10 @@ This repo holds the free core edition only: the skill instructions + the render 
 4. QA in 2 rounds: test frames per expression and key movement, then key frames of the finished video.
 
 See `SKILL.md` in the version folder for the full rules.
+
+## More skills from Oyen
+
+- [Stickman World Unstoppable Shorts — Claude, Muse AI, ChatGPT & Gemini](https://github.com/shadowxrimuru/Melek-ilmu-stickman-shorts-claude) (free) — Make vertical 9:16 stickman Shorts with 3D cartoon characters — maths, manners, and motivation, built from the real Melek Ilmu production workflow.
+- [Oyen Stick Figure Shorts — Claude, Muse AI, ChatGPT & Gemini](https://github.com/shadowxrimuru/Oyen-stick-figure-shorts-Claude-Muse-ai-cgpt-Gemini-) (free) — Make vertical 9:16 stick-figure Shorts: a thin-line blue figure under a full moon, a minimalist house, and big bilingual text (Indonesian + English).
+- [Stickman World Unstoppable Shorts — Claude, Muse AI, ChatGPT & Gemini](https://www.agensi.io/skills/stickman-world-unstoppable-shorts) ($2) — The complete edition of the stickman skill, with the exclusive BONUS-AGENSI.md quick-start guide.
+- [Oyen Stick Figure Shorts — Claude, Muse AI, ChatGPT & Gemini](https://www.agensi.io/skills/oyen-stick-figure-shorts-claude-muse-ai-chatgpt-gemini) ($2) — The complete edition of the stick figure skill, with the full style study and a worked demo.
